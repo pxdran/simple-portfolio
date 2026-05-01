@@ -1,0 +1,44 @@
+body{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.todo{
+  height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 4em;
+}
+
+li {
+  font-size: 1.5em;
+  font-family: Monospace;
+}
+
+input{
+  border: 1px solid black;
+  border-radius: 5px;
+  font-size: 1.2em;
+  outline: none;
+  padding: 4px 7px;
+}
+
+button{
+  color: white;
+  background-color: hsl(242.2,92.2%,53.6%);
+  border-radius: 5px;
+  padding: 5px 20px;
+  font-weight: bold;
+  font-size: 1.5em; 
+}
+
+button:hover{
+  background-color: hsl(242.2,92.2%,60.50%);
+}
